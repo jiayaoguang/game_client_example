@@ -1,0 +1,141 @@
+[ {
+  "sn" : 1,
+  "name" : "龙-1",
+  "type" : 0,
+  "imageUrl" : "Cards/card_1",
+  "attack" : 10,
+  "hp" : 100
+}, {
+  "sn" : 2,
+  "name" : "龙-2",
+  "type" : 0,
+  "imageUrl" : "Cards/card_2",
+  "attack" : 11,
+  "hp" : 100
+}, {
+  "sn" : 3,
+  "name" : "龙-3",
+  "type" : 0,
+  "imageUrl" : "Cards/card_3",
+  "attack" : 12,
+  "hp" : 100
+}, {
+  "sn" : 4,
+  "name" : "龙-4",
+  "type" : 0,
+  "imageUrl" : "Cards/card_4",
+  "attack" : 13,
+  "hp" : 100
+}, {
+  "sn" : 5,
+  "name" : "龙-5",
+  "type" : 0,
+  "imageUrl" : "Cards/card_5",
+  "attack" : 14,
+  "hp" : 100
+}, {
+  "sn" : 6,
+  "name" : "龙-6",
+  "type" : 0,
+  "imageUrl" : "Cards/card_6",
+  "attack" : 15,
+  "hp" : 100
+}, {
+  "sn" : 7,
+  "name" : "龙-7",
+  "type" : 0,
+  "imageUrl" : "Cards/card_7",
+  "attack" : 16,
+  "hp" : 100
+}, {
+  "sn" : 8,
+  "name" : "龙-8",
+  "type" : 0,
+  "imageUrl" : "Cards/card_8",
+  "attack" : 17,
+  "hp" : 100
+}, {
+  "sn" : 9,
+  "name" : "龙-9",
+  "type" : 0,
+  "imageUrl" : "Cards/card_9",
+  "attack" : 18,
+  "hp" : 100
+}, {
+  "sn" : 10,
+  "name" : "龙-10",
+  "type" : 0,
+  "imageUrl" : "Cards/card_10",
+  "attack" : 19,
+  "hp" : 100
+}, {
+  "sn" : 11,
+  "name" : "龙-11",
+  "type" : 0,
+  "imageUrl" : "Cards/card_11",
+  "attack" : 20,
+  "hp" : 100
+}, {
+  "sn" : 12,
+  "name" : "龙-12",
+  "type" : 0,
+  "imageUrl" : "Cards/card_12",
+  "attack" : 21,
+  "hp" : 100
+}, {
+  "sn" : 13,
+  "name" : "龙-13",
+  "type" : 0,
+  "imageUrl" : "Cards/card_13",
+  "attack" : 22,
+  "hp" : 100
+}, {
+  "sn" : 14,
+  "name" : "龙-14",
+  "type" : 0,
+  "imageUrl" : "Cards/card_14",
+  "attack" : 23,
+  "hp" : 100
+}, {
+  "sn" : 15,
+  "name" : "龙-15",
+  "type" : 0,
+  "imageUrl" : "Cards/card_15",
+  "attack" : 24,
+  "hp" : 100
+}, {
+  "sn" : 16,
+  "name" : "龙-16",
+  "type" : 0,
+  "imageUrl" : "Cards/card_16",
+  "attack" : 25,
+  "hp" : 100
+}, {
+  "sn" : 17,
+  "name" : "龙-17",
+  "type" : 0,
+  "imageUrl" : "Cards/card_17",
+  "attack" : 26,
+  "hp" : 100
+}, {
+  "sn" : 18,
+  "name" : "龙-18",
+  "type" : 0,
+  "imageUrl" : "Cards/card_18",
+  "attack" : 27,
+  "hp" : 100
+}, {
+  "sn" : 19,
+  "name" : "龙-19",
+  "type" : 0,
+  "imageUrl" : "Cards/card_19",
+  "attack" : 28,
+  "hp" : 100
+}, {
+  "sn" : 20,
+  "name" : "龙-20",
+  "type" : 0,
+  "imageUrl" : "Cards/card_20",
+  "attack" : 29,
+  "hp" : 100
+} ]

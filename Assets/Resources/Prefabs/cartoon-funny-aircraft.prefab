@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2699240235502083904
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8700617353114198275, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -66.37656
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 33.398132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -35.45269
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6722085885383957590, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_Range
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 65702495048144492, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      propertyPath: m_Name
+      value: cartoon-funny-aircraft
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -5963649755964681902}
+    - targetCorrespondingSourceObject: {fileID: 6335250783087129314, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 561915988959713779}
+  m_SourcePrefab: {fileID: 100100000, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+--- !u!1 &3005248267874607633 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+  m_PrefabInstance: {fileID: 2699240235502083904}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-5963649755964681902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3005248267874607633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b84b8867150cce4c9b8ce7c7b95986e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  healthBarOffset: {x: 0, y: 2, z: 0}
+  healthBarScale: {x: 0.2, y: 0.2, z: 0.2}
+  maxHp: 100
+  spwanCdTime: 3
+  spwanOffset: {x: 0, y: 3, z: 0}
+  detectionRadius: 10
+  target: {fileID: 0}
+  bombPrefab: {fileID: 2246243126010871136, guid: 726432fd159af72418addc4e0e6deb65, type: 3}
+--- !u!1 &8259308923851861410 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6335250783087129314, guid: bf95e66df9240d847848ddbb65a9b3bc, type: 3}
+  m_PrefabInstance: {fileID: 2699240235502083904}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &561915988959713779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8259308923851861410}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d5936732a696d445acd0fb8c8527a36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rotationSpeed: 500
+  rotateDir: {x: 0, y: 0, z: 1}
